@@ -1,0 +1,31 @@
+Sequence Analysis Report
+==================================================
+
+Sequence ID : Human_Sequence
+Length      : 54 bp
+GC Content  : 57.41%
+Composition:
+A : 12
+T : 11
+G : 16
+C : 15
+
+Sequence ID : Mouse_Sequence
+Length      : 53 bp
+GC Content  : 56.60%
+Composition:
+A : 13
+T : 12
+G : 14
+C : 14
+
+Sequence ID : Plant_Sequence
+Length      : 56 bp
+GC Content  : 58.93%
+Composition:
+A : 12
+T : 11
+G : 17
+C : 16
+
+Analysis Completed Successfully!
